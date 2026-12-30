@@ -14,6 +14,7 @@ I build business applications end to end: database design in SQL Server, back en
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -37,3 +38,4 @@ I build business applications end to end: database design in SQL Server, back en
 | [**Inventory Management (Angular)**](https://github.com/Imam10101/Inventory-Management-Angular) | Front end for the inventory API: products, purchases, orders, returns and damages. | Angular 17, Material, PrimeNG |
 | [**Blazor CRUD App**](https://github.com/Imam10101/BlazorCrudApp) | Client management with a Blazor WebAssembly front end and a Web API back end. | .NET 8, Blazor WASM, EF Core 8 |
 | [**Master–Details Form**](https://github.com/Imam10101/CCF_Master-Details) | Applicant form with photo upload and several work experiences saved together. | ASP.NET Core MVC, EF Core |
+| [**MediFind**](https://github.com/Imam10101/MediFind) | Console app to find which pharmacy has a medicine in stock, with pharmacist inventory and admin approval and reports. | C++, file handling |
